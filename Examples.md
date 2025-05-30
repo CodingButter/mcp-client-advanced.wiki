@@ -19,7 +19,7 @@ Parallel execution with intelligent orchestration:
 
 ```mermaid
 graph LR
-    User[👤 User Request<br/>"Morning briefing"] --> Governor[🧠 Central Governor]
+    User["👤 User Request<br/>Morning briefing"] --> Governor["🧠 Central Governor"]
     
     Governor --> Weather[🌤️ Weather API<br/>2 seconds]
     Governor --> Calendar[📅 Calendar API<br/>3 seconds]
@@ -256,7 +256,7 @@ This example demonstrates how the Governor decomposes a complex task into an opt
 
 ```mermaid
 graph TD
-    Start[📝 User Request<br/>"Integrate SuperAnalytics v2.5"] --> Governor[🧠 Central Governor<br/>Task Decomposition]
+    Start["📝 User Request<br/>Integrate SuperAnalytics v2.5"] --> Governor["🧠 Central Governor<br/>Task Decomposition"]
     
     Governor --> T1[T1: Download Library<br/>2 min]
     Governor --> T3[T3: Analyze Project Events<br/>3 min]
